@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KHQ990S1DG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KHQ990S1DG');</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ISO 27001 en empresas de desarrollo de software</title>
+<meta name="description" content="Los controles del Anexo A que afectan a quien hace software (ciclo de vida seguro, codificación segura, pruebas, entornos, cambios y desarrollo externalizado) y qué evidencia sirve de lo que ya hace tu equipo.">
+<link rel="canonical" href="https://cursosiso.com/blog/iso-27001-desarrollo-software/">
+<link rel="icon" type="image/svg+xml" href="https://cursosiso.com/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Academia ISO">
+<meta property="og:title" content="ISO 27001 en empresas de desarrollo de software">
+<meta property="og:description" content="Los controles del Anexo A que afectan a quien hace software (ciclo de vida seguro, codificación segura, pruebas, entornos, cambios y desarrollo externalizado) y qué evidencia sirve de lo que ya hace tu equipo.">
+<meta property="og:url" content="https://cursosiso.com/blog/iso-27001-desarrollo-software/">
+<meta property="og:image" content="https://cursosiso.com/assets/og/iso-27001.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ISO 27001 en empresas de desarrollo de software">
+<meta name="twitter:description" content="Los controles del Anexo A que afectan a quien hace software (ciclo de vida seguro, codificación segura, pruebas, entornos, cambios y desarrollo externalizado) y qué evidencia sirve de lo que ya hace tu equipo.">
+<meta name="twitter:image" content="https://cursosiso.com/assets/og/iso-27001.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#1A3A5C;--azul-mid:#2563A8;--acento:#E85820;--verde:#2D8B5A;--rojo:#C0392B;--morado:#5B4B8A;--tinta:#22303C;--gris:#54657A;--fondo:#FAFBFC;--linea:#E3E9EF;--curso:var(--azul-mid)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,-apple-system,sans-serif;color:var(--tinta);background:var(--fondo);line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;color:var(--azul);line-height:1.22}
+h2{font-size:1.7rem;margin-bottom:1.2rem}
+p{margin-bottom:1rem}
+a{color:var(--azul-mid)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--azul-mid);outline-offset:2px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+header.site{background:#fff;border-bottom:1px solid var(--linea);position:sticky;top:0;z-index:10}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;min-height:62px;flex-wrap:wrap;gap:.3rem .8rem;padding-top:8px;padding-bottom:8px}
+.logo{font-family:'DM Serif Display',Georgia,serif;font-size:1.3rem;color:var(--azul);text-decoration:none;display:flex;align-items:center;gap:.55rem}
+.logo::before{content:"";width:6px;height:24px;background:var(--acento)}
+nav.main{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap}
+nav.main a{color:var(--tinta);text-decoration:none;font-size:.93rem}
+nav.main a:hover{color:var(--azul-mid);text-decoration:underline}
+nav.main a.lang{border:1px solid var(--linea);border-radius:5px;padding:.15rem .6rem;font-size:.85rem;color:var(--gris)}
+section{padding:54px 0}
+footer.site{background:#0F2438;color:#9FB8D0;padding:44px 0;font-size:.9rem}
+footer.site a{color:#C9D8E6;text-decoration:none}
+footer.site a:hover{text-decoration:underline}
+footer.site .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.6rem;margin-bottom:1.6rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+footer.site li{list-style:none;margin-bottom:.35rem}
+.breadcrumb{font-size:.85rem;color:var(--gris);padding-top:14px}
+.breadcrumb a{color:var(--gris)}
+.breadcrumb ol{list-style:none;display:flex;gap:.5rem;flex-wrap:wrap}
+.breadcrumb li+li::before{content:"›";margin-right:.5rem}
+article.post{max-width:720px;margin:0 auto;padding:40px 24px 64px}
+article.post h1{font-size:clamp(1.8rem,4vw,2.5rem);margin:1rem 0 .6rem}
+article.post h2{margin-top:2.2rem}
+article.post h3{font-size:1.15rem;margin-top:1.6rem;margin-bottom:.4rem}
+article.post .meta{color:var(--gris);font-size:.9rem;margin-bottom:1.6rem}
+article.post table{border-collapse:collapse;width:100%;margin:1.2rem 0;font-size:.93rem}
+article.post th,article.post td{border:1px solid var(--linea);padding:.55rem .7rem;text-align:left;vertical-align:top}
+article.post th{background:#fff;color:var(--azul)}
+article.post ul,article.post ol{margin:0 0 1rem 1.3rem}
+article.post li{margin-bottom:.4rem}
+.ejemplo{background:#fff;border:1px solid var(--linea);border-left:4px solid var(--azul-mid);border-radius:6px;padding:1.1rem 1.3rem;margin:1.5rem 0;font-size:.95rem}
+.ejemplo h3{margin-top:1rem}
+.ejemplo h3:first-child{margin-top:0}
+.aviso-curso{background:#fff;border:1px solid var(--linea);border-left:4px solid var(--acento);border-radius:6px;padding:1.1rem 1.3rem;margin:1.8rem 0}
+.faq details{border:1px solid var(--linea);border-radius:6px;padding:.2rem 1rem;margin:.7rem 0;background:#fff}
+.faq summary{font-weight:600;cursor:pointer;padding:.7rem 0;color:var(--azul)}
+.faq details[open] summary{margin-bottom:.4rem}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "ISO 27001 en empresas de desarrollo de software", "description": "Los controles del Anexo A que afectan a quien hace software (ciclo de vida seguro, codificación segura, pruebas, entornos, cambios y desarrollo externalizado) y qué evidencia sirve de lo que ya hace tu equipo.", "inLanguage": "es", "author": {"@type": "Organization", "name": "Academia ISO"}, "publisher": {"@type": "Organization", "name": "Academia ISO", "url": "https://cursosiso.com/"}, "datePublished": "2026-12-05", "dateModified": "2026-12-05", "mainEntityOfPage": "https://cursosiso.com/blog/iso-27001-desarrollo-software/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://cursosiso.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://cursosiso.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "ISO 27001 en empresas de desarrollo de software", "item": "https://cursosiso.com/blog/iso-27001-desarrollo-software/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué controles de ISO 27001 afectan al desarrollo de software?", "acceptedAnswer": {"@type": "Answer", "text": "Sobre todo los del grupo tecnológico del Anexo A de la edición 2022: 8.25 Ciclo de vida de desarrollo seguro, 8.26 Requisitos de seguridad de las aplicaciones, 8.27 Arquitectura de sistemas seguros y principios de ingeniería, 8.28 Codificación segura, 8.29 Pruebas de seguridad en el desarrollo y la aceptación, 8.30 Desarrollo externalizado, 8.31 Separación de los entornos de desarrollo, prueba y producción, 8.32 Gestión del cambio y 8.33 Información de la prueba. Se suman 5.8 (seguridad en la gestión de proyectos), 8.4 (acceso al código fuente) y 8.9 (gestión de la configuración)."}}, {"@type": "Question", "name": "¿Qué controles nuevos de la edición 2022 tocan al desarrollo?", "acceptedAnswer": {"@type": "Answer", "text": "Dos que no existían en 2013: 8.28 Codificación segura y 8.9 Gestión de la configuración. El resto de controles de desarrollo vienen de los antiguos 14.1, 14.2 y 14.3, fusionados o renumerados."}}, {"@type": "Question", "name": "¿Hay que aplicar todos esos controles?", "acceptedAnswer": {"@type": "Answer", "text": "Los controles se eligen en el tratamiento de riesgos. Después la norma obliga a compararlos con los 93 del Anexo A y a recoger en la Declaración de Aplicabilidad si se aplica cada uno y por qué. Si tu empresa no subcontrata desarrollo, por ejemplo, 8.30 puede quedar excluido con esa justificación."}}, {"@type": "Question", "name": "¿Qué pasa si subcontratamos parte del desarrollo?", "acceptedAnswer": {"@type": "Answer", "text": "Entra el control 8.30 Desarrollo externalizado, que viene del antiguo 14.2.7. El proveedor no queda fuera de tu sistema: lo que desarrolla para ti tiene que cumplir tus reglas, y eso se apoya también en los controles de proveedores (5.19 a 5.22)."}}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="logo" href="../../">Academia ISO</a><nav class="main" aria-label="principal"><a href="../../#cursos">Cursos</a><a href="../../blog/">Blog</a><a href="../../recursos/">Plantillas</a><a class="lang" href="../../pt/" hreflang="pt-BR" lang="pt-BR">PT-BR</a></nav></div></header>
+<main>
+<article class="post">
+<div class="breadcrumb"><ol><li><a href="../../">Inicio</a></li><li><a href="../">Blog</a></li><li aria-current="page">Seguridad de la información</li></ol></div>
+<h1>ISO 27001 en empresas de desarrollo de software</h1>
+<p class="meta">Academia ISO · 5 de diciembre de 2026 · Seguridad de la información · 6 min de lectura</p>
+
+<p>Si tu empresa hace software y un cliente te pide ISO 27001, la parte de la norma que más te afecta es la de desarrollo. Aquí tienes los controles del Anexo A que tocan a un equipo de desarrollo, de qué control de 2013 viene cada uno y qué evidencia puedes enseñar al auditor con lo que tu equipo ya hace.</p>
+
+<h2>Primero: los controles se eligen, no se aplican todos</h2>
+<p>ISO/IEC 27001:2022 tiene 93 controles en su Anexo A. No hay que aplicarlos todos. Los controles salen de la <a href="../evaluacion-tratamiento-riesgos-iso-27001/">evaluación y el tratamiento de riesgos</a>, y después se comparan con los 93 del Anexo A. El resultado va a la <a href="../declaracion-de-aplicabilidad-soa-iso-27001/">Declaración de Aplicabilidad</a>, que dice qué controles aplicas, cuáles no y por qué.</p>
+<p>En una empresa que vive de hacer software, los controles de desarrollo casi siempre se aplican, porque ahí está buena parte del riesgo.</p>
+
+<h2>Los controles que afectan al desarrollo</h2>
+<p>Casi todos están en el grupo de controles tecnológicos (8.1 a 8.34). En la edición de 2013 estaban sobre todo en el dominio 14, «Adquisición, desarrollo y mantenimiento de sistemas». La correspondencia entre ediciones es la de la tabla publicada en español por la certificadora NQA.</p>
+<table><thead><tr><th>Control (2022)</th><th>Venía de (2013)</th><th>Qué hay que poder enseñar</th></tr></thead><tbody><tr><td>5.8 Seguridad de la información en la gestión de proyectos</td><td>6.1.5 y 14.1.1</td><td>Que cada proyecto recoja sus riesgos y requisitos de seguridad desde el arranque: en la ficha del proyecto, en las historias de usuario o en los criterios de aceptación.</td></tr><tr><td>8.4 Acceso al código fuente</td><td>9.4.5</td><td>Quién puede leer y quién puede escribir en cada repositorio, y por qué. Sirve el listado de permisos del repositorio y su revisión periódica.</td></tr><tr><td>8.9 Gestión de la configuración</td><td>nuevo en 2022</td><td>Configuraciones de servidores, contenedores y servicios definidas, controladas y revisadas. La infraestructura como código versionada es una buena evidencia.</td></tr><tr><td>8.25 Ciclo de vida de desarrollo seguro</td><td>14.2.1</td><td>Reglas escritas para desarrollar con seguridad en todas las fases: diseño, código, pruebas, despliegue y mantenimiento.</td></tr><tr><td>8.26 Requisitos de seguridad de las aplicaciones</td><td>14.1.2 y 14.1.3</td><td>Los requisitos de seguridad de cada aplicación identificados y aprobados antes de construirla, sobre todo si maneja datos personales o pagos.</td></tr><tr><td>8.27 Arquitectura de sistemas seguros y principios de ingeniería</td><td>14.2.5</td><td>Principios de diseño seguro que el equipo aplica y que se pueden enseñar: por ejemplo, en una guía de arquitectura.</td></tr><tr><td>8.28 Codificación segura</td><td>nuevo en 2022</td><td>Normas de codificación segura que se aplican de verdad: revisión de código, análisis estático, control de dependencias.</td></tr><tr><td>8.29 Pruebas de seguridad en el desarrollo y la aceptación</td><td>14.2.8 y 14.2.9</td><td>Pruebas de seguridad definidas y ejecutadas antes de pasar a producción, con su resultado guardado.</td></tr><tr><td>8.30 Desarrollo externalizado</td><td>14.2.7</td><td>Si subcontratas desarrollo, que el proveedor trabaje con tus requisitos y que lo compruebes.</td></tr><tr><td>8.31 Separación de los entornos de desarrollo, prueba y producción</td><td>12.1.4 y 14.2.6</td><td>Entornos separados, y nadie del equipo de desarrollo tocando producción sin un procedimiento.</td></tr><tr><td>8.32 Gestión del cambio</td><td>12.1.2, 14.2.2, 14.2.3 y 14.2.4</td><td>Cada cambio que llega a producción está registrado, revisado y aprobado, y se puede deshacer.</td></tr><tr><td>8.33 Información de la prueba</td><td>14.3.1</td><td>Los datos que se usan en pruebas, elegidos y protegidos. Copiar la base de datos de producción a un entorno de pruebas sin protegerla es el caso típico que se audita.</td></tr></tbody></table>
+<p>Los dos controles nuevos de 2022 que más afectan a un equipo de desarrollo son <strong>8.28 Codificación segura</strong> y <strong>8.9 Gestión de la configuración</strong>. Si tu sistema venía de la edición de 2013, son los primeros que hay que revisar.</p>
+
+<h2>Qué evidencia sirve de lo que ya hacéis</h2>
+<p>Muchos equipos ya trabajan de una forma que cubre buena parte de estos controles. El trabajo es ponerlo por escrito y guardar el rastro:</p>
+<ul>
+<li><strong>Repositorio con ramas protegidas y revisión de código obligatoria</strong>: sirve para 8.4 (quién toca el código), 8.28 (revisión) y 8.32 (cada cambio revisado y aprobado).</li>
+<li><strong>Integración continua con análisis estático y de dependencias</strong>: sirve para 8.28 y 8.29, y también para 8.8 Gestión de las vulnerabilidades técnicas.</li>
+<li><strong>Entornos separados con permisos distintos</strong>: es 8.31.</li>
+<li><strong>Datos de prueba sintéticos o enmascarados</strong>: es 8.33, junto con 8.11 Enmascaramiento de datos.</li>
+<li><strong>Infraestructura como código en el repositorio</strong>: es la evidencia más directa de 8.9.</li>
+</ul>
+<p>Lo que el auditor comprueba es que haya reglas definidas y que se cumplan. Una política de desarrollo seguro descargada de internet que nadie sigue no cubre 8.25: en la fase 2 de la auditoría se piden ejemplos reales de cambios y pruebas.</p>
+
+<h2>Errores habituales</h2>
+<ul>
+<li><strong>Copiar la base de datos de producción al entorno de pruebas</strong> sin enmascarar los datos personales.</li>
+<li><strong>Subcontratar desarrollo sin cláusulas de seguridad</strong> en el contrato, ni forma de comprobar lo que entrega el proveedor (8.30).</li>
+<li><strong>Dar a todo el equipo permisos de administrador</strong> en todos los repositorios y entornos.</li>
+<li><strong>Escribir los requisitos de seguridad al final</strong>, cuando la aplicación ya está hecha, en vez de en el arranque del proyecto (5.8 y 8.26).</li>
+</ul>
+<p>Si desarrollas para la administración pública, tu cliente puede pedirte además el Esquema Nacional de Seguridad: las diferencias están en <a href="../iso-27001-vs-ens/">ISO 27001 frente al ENS</a>. Y para ver el Anexo A completo, con los cuatro grupos de controles, tienes <a href="../controles-anexo-a-iso-27001/">los controles del Anexo A de ISO 27001</a>.</p>
+
+<div class="aviso-curso"><p style="margin:0"><strong>Fórmate para implantarlo tú:</strong> el <a href="../../curso-iso-27001/">curso ISO 27001 + 27701</a> recorre la norma cláusula a cláusula, de la evaluación de riesgos y la Declaración de Aplicabilidad a la auditoría interna, para que tu equipo de desarrollo llegue a la certificación sabiendo qué se le va a pedir.</p></div>
+
+<h2>Preguntas frecuentes sobre ISO 27001 y desarrollo de software</h2>
+<div class="faq">
+<details><summary>¿Qué controles de ISO 27001 afectan al desarrollo de software?</summary><p>Sobre todo los del grupo tecnológico del Anexo A de la edición 2022: 8.25 Ciclo de vida de desarrollo seguro, 8.26 Requisitos de seguridad de las aplicaciones, 8.27 Arquitectura de sistemas seguros y principios de ingeniería, 8.28 Codificación segura, 8.29 Pruebas de seguridad en el desarrollo y la aceptación, 8.30 Desarrollo externalizado, 8.31 Separación de los entornos de desarrollo, prueba y producción, 8.32 Gestión del cambio y 8.33 Información de la prueba. Se suman 5.8 (seguridad en la gestión de proyectos), 8.4 (acceso al código fuente) y 8.9 (gestión de la configuración).</p></details><details><summary>¿Qué controles nuevos de la edición 2022 tocan al desarrollo?</summary><p>Dos que no existían en 2013: 8.28 Codificación segura y 8.9 Gestión de la configuración. El resto de controles de desarrollo vienen de los antiguos 14.1, 14.2 y 14.3, fusionados o renumerados.</p></details><details><summary>¿Hay que aplicar todos esos controles?</summary><p>Los controles se eligen en el tratamiento de riesgos. Después la norma obliga a compararlos con los 93 del Anexo A y a recoger en la Declaración de Aplicabilidad si se aplica cada uno y por qué. Si tu empresa no subcontrata desarrollo, por ejemplo, 8.30 puede quedar excluido con esa justificación.</p></details><details><summary>¿Qué pasa si subcontratamos parte del desarrollo?</summary><p>Entra el control 8.30 Desarrollo externalizado, que viene del antiguo 14.2.7. El proveedor no queda fuera de tu sistema: lo que desarrolla para ti tiene que cumplir tus reglas, y eso se apoya también en los controles de proveedores (5.19 a 5.22).</p></details>
+</div>
+</article>
+</main>
+<footer class="site"><div class="wrap"><div class="cols"><div><h3>Academia ISO</h3><p>Formación online en normas ISO para profesionales de la gestión, la calidad, la seguridad y la tecnología.</p></div><div><h3>Cursos</h3><ul><li><a href="../../curso-iso-9001/">Curso ISO 9001</a></li><li><a href="../../curso-iso-14001/">Curso ISO 14001</a></li><li><a href="../../curso-iso-27001/">Curso ISO 27001 + 27701</a></li><li><a href="../../curso-iso-45001/">Curso ISO 45001</a></li><li><a href="../../curso-iso-42001/">Curso ISO/IEC 42001</a></li></ul></div><div><h3>Más</h3><ul><li><a href="../../blog/">Blog</a></li><li><a href="../../pt/">Cursos em português</a></li></ul></div></div><p>© 2026 · Página gestionada por Isotecnia · Pagos procesados por Hotmart · Garantía de reembolso de 15 días · <a href="/privacidad/">Privacidad</a></p></div></footer>
+</body>
+</html>
